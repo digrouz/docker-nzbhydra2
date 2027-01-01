@@ -2,6 +2,7 @@
 
 [![auto-update](https://github.com/digrouz/docker-nzbhydra2/actions/workflows/auto-update.yml/badge.svg)](https://github.com/digrouz/docker-nzbhydra2/actions/workflows/auto-update.yml)
 [![dockerhub](https://github.com/digrouz/docker-nzbhydra2/actions/workflows/dockerhub.yml/badge.svg)](https://github.com/digrouz/docker-nzbhydra2/actions/workflows/dockerhub.yml)
+[![package-list](https://github.com/digrouz/docker-nzbhydra2/actions/workflows/package-list.yml/badge.svg)](https://github.com/digrouz/docker-nzbhydra2/actions/workflows/package-list.yml)
 ![Docker Pulls](https://img.shields.io/docker/pulls/digrouz/nzbhydra2)
 
 Installs nzbhydra into a Linux container
